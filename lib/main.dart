@@ -4,18 +4,18 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'features/scanner/presentation/scanner_screen.dart';
 
 void main() {
-  runApp(const ProviderScope(child: MyApp()));
+  runApp(const ProviderScope(child: PokemonOcrApp()));
 }
 
-class MyApp extends StatelessWidget {
-  const MyApp({super.key});
+class PokemonOcrApp extends StatelessWidget {
+  const PokemonOcrApp({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Pokémon OCR Scanner',
+      title: 'Pokemon OCR Scanner',
       theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.red),
         useMaterial3: true,
       ),
       home: const ScannerScreen(),
